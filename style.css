@@ -99,6 +99,13 @@ section h2 { font-size: 14px; color: var(--text-3); font-weight: 500; margin-bot
 .project-text li { position: relative; padding-left: 16px; color: var(--text-2); font-size: 15px; }
 .project-text li::before { content: ""; position: absolute; left: 0; top: 11px; width: 6px; height: 1px; background: var(--text-3); }
 
+.earlier { margin-top: 96px; }
+.earlier h3 { font-size: 20px; }
+.earlier-list { list-style: none; margin: 0; padding: 0; }
+.earlier-list li { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.earlier-list li:last-child { border-bottom: 1px solid var(--line); }
+.earlier-list li span:last-child { color: var(--text-2); }
+
 /* Timeline */
 .timeline { list-style: none; margin: 0; padding: 0; }
 .timeline li { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 24px 0; border-top: 1px solid var(--line); }
@@ -124,7 +131,8 @@ section h2 { font-size: 14px; color: var(--text-3); font-weight: 500; margin-bot
   .lede { font-size: 17px; }
   .facts { grid-template-columns: repeat(2, 1fr); }
   .project { grid-template-columns: 1fr; gap: 24px; }
-  .timeline li { grid-template-columns: 1fr; gap: 4px; }
+  .timeline li, .earlier-list li { grid-template-columns: 1fr; gap: 4px; }
+  .earlier { margin-top: 72px; }
   .work, .exp, .skills, .contact { padding-top: 72px; }
   .links { gap: 16px; }
   .foot { flex-direction: column; gap: 4px; }
