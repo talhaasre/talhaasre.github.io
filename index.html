@@ -15,149 +15,160 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Talha Asre","jobTitle":"Programmer","worksFor":{"@type":"Organization","name":"SILD"},"address":{"@type":"PostalAddress","addressLocality":"Kuwait City","addressCountry":"KW"},"alumniOf":"University of Mumbai","url":"https://talhaasre.github.io/","sameAs":["https://www.linkedin.com/in/talhaasre/","https://github.com/talhaasre"]}
+{"@context":"https://schema.org","@type":"Person","name":"Talha Asre","jobTitle":"Programmer","worksFor":{"@type":"Organization","name":"SILD"},"address":{"@type":"PostalAddress","addressLocality":"Kuwait City","addressCountry":"KW"},"alumniOf":"University of Mumbai","email":"talhaasre786@gmail.com","url":"https://talhaasre.github.io/","sameAs":["https://www.linkedin.com/in/talhaasre/","https://github.com/talhaasre"]}
 </script>
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap nav-row">
-    <a class="brand" href="#top">Talha Asre</a>
-    <nav class="links">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+<div class="layout">
 
-<main id="top">
-
-  <section class="hero wrap">
-    <div class="hero-text">
+  <aside class="side">
+    <div class="side-inner">
+      <img class="photo" src="assets/talha-asre.jpg" width="320" height="320" alt="Talha Asre">
       <p class="status"><span class="dot" aria-hidden="true"></span>Open to team lead roles</p>
-      <h1>I build and run the software our clinics in Kuwait, the UAE and Qatar work on every day</h1>
-      <p class="lede">I'm a programmer at SILD with about 5 years of building software. I look after the Bato Clinic EMR and the Mara ERP, guide our 2 developers, and still write most of the code myself.</p>
+
+      <div class="block">
+        <h2>Contact</h2>
+        <p>Salmiya, Kuwait</p>
+        <a href="tel:+96565910095">+965 6591 0095</a>
+        <a href="mailto:talhaasre786@gmail.com">talhaasre786@gmail.com</a>
+        <a href="https://www.linkedin.com/in/talhaasre/">linkedin.com/in/talhaasre</a>
+        <a href="https://github.com/talhaasre">github.com/talhaasre</a>
+      </div>
+
+      <div class="block">
+        <h2>Top skills</h2>
+        <p>Software Architecture</p>
+        <p>Electronic Medical Record (EMR)</p>
+        <p>Technical Leadership</p>
+      </div>
+
+      <div class="block">
+        <h2>Tools</h2>
+        <ul class="chips">
+          <li>NestJS</li><li>Node.js</li><li>TypeScript</li><li>Next.js</li><li>React</li><li>Laravel</li><li>PHP</li><li>MySQL</li><li>PostgreSQL</li><li>Microservices</li><li>FHIR</li><li>Docker</li><li>AWS</li><li>DigitalOcean</li><li>Claude API</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Certifications</h2>
+        <p>Diploma in Web Designing</p>
+        <p>Getting Started with Azure DevOps Boards</p>
+      </div>
+
+      <div class="block">
+        <h2>Education</h2>
+        <p>BSc Computer Science</p>
+        <p class="dim">University of Mumbai, 2017 to 2020</p>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="intro">
+      <img class="photo-m" src="assets/talha-asre.jpg" width="320" height="320" alt="">
+      <h1>Talha Asre</h1>
+      <p class="headline">Programmer · Full Stack and DevOps · EMR, ERP and POS systems · NestJS, AWS</p>
+      <p class="place">Kuwait City · Residency transferable</p>
       <div class="actions">
-        <a class="btn primary" href="https://www.linkedin.com/in/talhaasre/">View LinkedIn</a>
-        <a class="btn" href="mailto:talhaasre786@gmail.com">Email me</a>
+        <a class="btn primary" href="mailto:talhaasre786@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/talhaasre/">LinkedIn</a>
       </div>
-    </div>
-    <figure class="portrait">
-      <img src="assets/talha-asre.jpg" width="320" height="320" alt="Talha Asre">
-      <figcaption><span>Kuwait City</span><span class="mono">Residency, transferable</span></figcaption>
-    </figure>
-  </section>
+    </header>
 
-  <section class="wrap" aria-label="At a glance">
-    <div class="facts">
-    <div class="fact"><span class="num">50+</span><span class="label">staff use the EMR every day</span></div>
-    <div class="fact"><span class="num">3</span><span class="label">countries on one system</span></div>
-    <div class="fact"><span class="num">71</span><span class="label">pages moved from PHP to NestJS and Next.js</span></div>
-    <div class="fact"><span class="num">18</span><span class="label">staff use the Mara ERP every day</span></div>
-    </div>
-  </section>
-
-  <section id="work" class="work wrap">
-    <h2>Work</h2>
-
-    <article class="project">
-      <div class="shot">
-        <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <img src="assets/bato-emr.jpg" width="1568" height="764" loading="lazy" alt="Bato Clinic EMR dashboard with amounts hidden">
+    <section class="sec">
+      <h2>Summary</h2>
+      <div class="prose">
+        <p>I'm a programmer in Kuwait. I've been building software for about 5 years.</p>
+        <p>At SILD I work on our own systems for our clinics and our salon and spa. I decide how we build things, review code and guide our 2 developers. Most days I'm still writing code myself.</p>
+        <p>A lot of my job is sitting with doctors, nurses, front desk and managers to understand what they need, then getting it live without breaking their day. I'm now looking for a team lead or management role. I don't plan to stop coding.</p>
       </div>
-      <div class="project-text">
-        <h3>Bato Clinic EMR</h3>
-        <p class="meta mono">NestJS · Next.js · FHIR · 2024 to now</p>
-        <p>The system our clinics run on. Appointments, billing, patient records, medical reports and our CRM. When I joined it was old PHP code with basic booking. I moved it to NestJS and Next.js while the clinics kept working.</p>
+      <div class="facts">
+        <div><span class="num">50+</span><span class="label">staff use the EMR every day</span></div>
+        <div><span class="num">3</span><span class="label">countries on one system</span></div>
+        <div><span class="num">71</span><span class="label">pages moved to NestJS and Next.js</span></div>
+        <div><span class="num">18</span><span class="label">staff use the Mara ERP daily</span></div>
+      </div>
+    </section>
+
+    <section class="sec" id="work">
+      <h2>Work</h2>
+
+      <article class="project">
+        <div class="shot">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Bato Clinic EMR</span></div>
+          <img src="assets/bato-emr.jpg" width="1568" height="764" loading="lazy" alt="Bato Clinic EMR dashboard with amounts hidden">
+        </div>
+        <div class="project-head">
+          <h3>Bato Clinic EMR</h3>
+          <p class="mono">NestJS · Next.js · FHIR · 2024 to now</p>
+        </div>
+        <p class="project-body">The system our clinics in Kuwait, the UAE and Qatar run on. Appointments, billing, patient records, medical reports and our CRM. When I joined it was old PHP code with very basic booking. I moved it to NestJS and Next.js while the clinics kept using it.</p>
+        <ul class="tags">
+          <li>NABIDH via FHIR</li><li>PACI Mobile ID</li><li>KNET</li><li>Deema</li><li>Meta ads leads</li><li>WhatsApp</li><li>Claude API assistant</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="shot">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Mara ERP</span></div>
+          <img src="assets/mara-erp.jpg" width="1568" height="718" loading="lazy" alt="Mara ERP appointment calendar with names hidden">
+        </div>
+        <div class="project-head">
+          <h3>Mara ERP</h3>
+          <p class="mono">Laravel · MySQL · built solo</p>
+        </div>
+        <p class="project-body">The ERP for Mara, our salon and spa in Kuwait. I built it from scratch on my own. Staff use it for bookings, POS, stock, payroll and finance, and customers get loyalty cards in Apple and Google Wallet.</p>
+        <ul class="tags">
+          <li>Bookings</li><li>POS</li><li>Stock</li><li>Payroll</li><li>Apple and Google Wallet</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="sec" id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <h3>The SILD for Import &amp; Export W.L.L</h3>
+        <p class="role">Programmer</p>
+        <p class="mono">December 2024 to present · Kuwait</p>
         <ul>
-          <li>Connected our Dubai clinic to NABIDH using FHIR</li>
-          <li>PACI Mobile ID for faster patient sign up, KNET and Deema for payments</li>
-          <li>Lead tracking for Meta ads, WhatsApp and Instagram in one place</li>
-          <li>Revenue and booking dashboards, plus an AI assistant on the Claude API for managers</li>
+          <li>Moved the Bato Clinic EMR from old PHP code to NestJS and Next.js, all 71 pages, while the clinics kept working</li>
+          <li>Put our branches in Kuwait, the UAE and Qatar on one system, used by over 50 staff every day</li>
+          <li>Built lead tracking for Meta ads, WhatsApp and Instagram so the call center follows up every lead in one place</li>
+          <li>Made patient sign up faster with PACI Mobile ID and made paying easier with KNET and Deema</li>
+          <li>Connected our Dubai clinic to NABIDH using FHIR to meet Dubai health rules</li>
+          <li>Gave management live revenue, profit and booking numbers with dashboards in both systems</li>
+          <li>Built a Meta ads dashboard with the Meta API so marketing can see how campaigns turn into bookings</li>
+          <li>Added an AI assistant using the Claude API so managers can ask about bookings and sales in plain words</li>
+          <li>Built Mara's ERP on my own in Laravel and MySQL. Bookings, POS, stock, payroll and finance</li>
+          <li>Review code and guide 2 developers, and make the architecture calls like moving to microservices</li>
+          <li>Look after releases, backups, our servers on AWS and DigitalOcean, and IT at our sites</li>
         </ul>
       </div>
-    </article>
 
-    <article class="project">
-      <div class="shot">
-        <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <img src="assets/mara-erp.jpg" width="1568" height="718" loading="lazy" alt="Mara ERP appointment calendar with names hidden">
-      </div>
-      <div class="project-text">
-        <h3>Mara ERP</h3>
-        <p class="meta mono">Laravel · MySQL · built solo</p>
-        <p>The ERP for Mara, our salon and spa in Kuwait. I built it from scratch on my own. Staff use it for bookings, POS, stock, payroll and finance.</p>
+      <div class="job">
+        <h3>Togglehead</h3>
+        <p class="role">Web Developer</p>
+        <p class="mono">December 2021 to December 2024 · Mumbai</p>
         <ul>
-          <li>Loyalty cards in Apple and Google Wallet</li>
-          <li>Commissions and payroll for every stylist</li>
-          <li>Used by 18 staff every day</li>
+          <li>Built websites and web apps for brands like Raymond, Welspun, UpGrad Living, Multimetals and Sanathan</li>
+          <li>Added a live stock price to Raymond's homepage by connecting a stock API</li>
+          <li>Led a client project with developers, a designer and a video editor, from planning the work to testing</li>
+          <li>Talked to clients directly about what they needed and handled hosting and launches</li>
+          <li>Grew from junior React developer to web developer in a year</li>
         </ul>
       </div>
-    </article>
-    <div class="earlier">
-      <h3>Earlier, at Togglehead</h3>
-      <p class="meta mono">React · 2021 to 2024</p>
-      <ul class="earlier-list">
-        <li><span>Raymond</span><span>Website, with a live stock price pulled from a stock API on the homepage</span></li>
-        <li><span>Welspun</span><span>Website</span></li>
-        <li><span>UpGrad Living</span><span>Website</span></li>
-        <li><span>Multimetals</span><span>Website</span></li>
-        <li><span>Sanathan</span><span>Website</span></li>
-        <li><span>Interact</span><span>Led the project with developers, a designer and a video editor, from planning to testing</span></li>
-      </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="experience" class="exp wrap">
-    <h2>Experience</h2>
-    <ol class="timeline">
-      <li>
-        <p class="when mono">Dec 2024 to now</p>
-        <div>
-          <h3>Programmer, SILD</h3>
-          <p class="where">Kuwait City</p>
-          <p>I build and run our own systems for Bato Clinic and Mara. I review code, guide 2 developers and make the architecture calls, like moving to microservices. I sit with doctors, nurses, front desk and managers to work out what they need. I also handle releases, backups, our servers on AWS and DigitalOcean, and IT at our sites.</p>
-        </div>
-      </li>
-      <li>
-        <p class="when mono">Dec 2021 to Dec 2024</p>
-        <div>
-          <h3>Web Developer, Togglehead</h3>
-          <p class="where">Mumbai</p>
-          <p>Built websites and web apps for brands like Raymond, Welspun and UpGrad Living. Led a client project with developers, a designer and a video editor. Started as a junior React developer and moved up after a year.</p>
-        </div>
-      </li>
-      <li>
-        <p class="when mono">2017 to 2020</p>
-        <div>
-          <h3>BSc Computer Science, University of Mumbai</h3>
-        </div>
-      </li>
-    </ol>
-  </section>
+    <footer class="foot">
+      <span>Talha Asre, Kuwait City</span>
+      <span class="mono">Updated December 2026</span>
+    </footer>
 
-  <section class="skills wrap" aria-labelledby="skills-h">
-    <h2 id="skills-h">Tools I use most</h2>
-    <p class="skill-list">NestJS, Node.js, TypeScript, Next.js, React, Laravel, PHP, MySQL, PostgreSQL, REST APIs, Microservices, FHIR, Docker, AWS, DigitalOcean, Claude API</p>
-  </section>
-
-  <section id="contact" class="contact wrap">
-    <h2>Contact</h2>
-    <p>I'm looking for a team lead or management role in Kuwait or the wider GCC. The best way to reach me is email or LinkedIn.</p>
-    <div class="actions">
-      <a class="btn primary" href="mailto:talhaasre786@gmail.com">talhaasre786@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/talhaasre/">LinkedIn</a>
-      <a class="btn" href="https://github.com/talhaasre">GitHub</a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="foot wrap">
-  <span>Talha Asre, Kuwait City</span>
-  <span class="mono">Updated December 2026</span>
-</footer>
+  </main>
+</div>
 
 </body>
 </html>
